@@ -84,28 +84,28 @@
 <rect
   x="0.00"
   y="0"
-  width="319.88"
+  width="238.08"
   height="10"
   fill="#10B981"
 />
 <rect
-  x="319.88"
+  x="238.08"
   y="0"
-  width="90.51"
+  width="126.76"
   height="10"
   fill="#F59E0B"
 />
 <rect
-  x="410.39"
+  x="364.85"
   y="0"
-  width="19.14"
+  width="66.99"
   height="10"
   fill="#8B5CF6"
 />
 <rect
-  x="429.53"
+  x="431.83"
   y="0"
-  width="16.47"
+  width="14.17"
   height="10"
   fill="#3B82F6"
 />
@@ -148,7 +148,7 @@
     fill="#10B981"
     text-anchor="end"
   >
-    67.6%
+    50.8%
   </text>
 
 </g>
@@ -175,7 +175,7 @@
     y="21"
     class="lang-name"
   >
-    Jupyter Notebook
+    TypeScript
   </text>
 
   <text
@@ -185,7 +185,7 @@
     fill="#F59E0B"
     text-anchor="end"
   >
-    19.1%
+    27.0%
   </text>
 
 </g>
@@ -212,7 +212,7 @@
     y="21"
     class="lang-name"
   >
-    Python
+    Jupyter Notebook
   </text>
 
   <text
@@ -222,7 +222,7 @@
     fill="#8B5CF6"
     text-anchor="end"
   >
-    4.0%
+    14.3%
   </text>
 
 </g>
@@ -249,7 +249,7 @@
     y="21"
     class="lang-name"
   >
-    Java
+    Python
   </text>
 
   <text
@@ -259,7 +259,7 @@
     fill="#3B82F6"
     text-anchor="end"
   >
-    3.5%
+    3.0%
   </text>
 
 </g>
