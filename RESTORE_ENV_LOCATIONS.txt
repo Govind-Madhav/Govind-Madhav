@@ -1,0 +1,8 @@
+﻿Repository: Govind-Madhav
+Source folder: E:\My projects\Govind-Madhav
+Date: 2026-11-20 21:17:10
+
+Environment and credential files (restore to this exact repository-relative path):
+
+
+Each path is relative to this repository root. Do not rename it unless an application's setup instructions require a copy.
