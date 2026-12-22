@@ -84,28 +84,28 @@
 <rect
   x="0.00"
   y="0"
-  width="413.13"
+  width="129.20"
   height="10"
   fill="#10B981"
 />
 <rect
-  x="413.13"
+  x="129.20"
   y="0"
-  width="13.48"
+  width="122.02"
   height="10"
   fill="#F59E0B"
 />
 <rect
-  x="426.61"
+  x="251.22"
   y="0"
-  width="12.07"
+  width="111.06"
   height="10"
   fill="#8B5CF6"
 />
 <rect
-  x="438.68"
+  x="362.28"
   y="0"
-  width="7.32"
+  width="83.72"
   height="10"
   fill="#3B82F6"
 />
@@ -148,7 +148,7 @@
     fill="#10B981"
     text-anchor="end"
   >
-    91.5%
+    23.2%
   </text>
 
 </g>
@@ -175,7 +175,7 @@
     y="21"
     class="lang-name"
   >
-    Python
+    HTML
   </text>
 
   <text
@@ -185,7 +185,7 @@
     fill="#F59E0B"
     text-anchor="end"
   >
-    3.0%
+    21.9%
   </text>
 
 </g>
@@ -212,7 +212,7 @@
     y="21"
     class="lang-name"
   >
-    TypeScript
+    Java
   </text>
 
   <text
@@ -222,7 +222,7 @@
     fill="#8B5CF6"
     text-anchor="end"
   >
-    2.7%
+    19.9%
   </text>
 
 </g>
@@ -249,7 +249,7 @@
     y="21"
     class="lang-name"
   >
-    Java
+    CSS
   </text>
 
   <text
@@ -259,7 +259,7 @@
     fill="#3B82F6"
     text-anchor="end"
   >
-    1.6%
+    15.0%
   </text>
 
 </g>
